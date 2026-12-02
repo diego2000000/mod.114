@@ -1,0 +1,83 @@
+Schifffahrtsgesellschaft
+
+s          s  s   s      4
+ c                 c     2
+  h     h           h    3
+   i                     1
+    fff               f  4
+       a             a   2
+        r                1
+         t             t 2
+           g             1
+            e  e         2
+                ll       2
+
+                           S   c   h     i    f    f    f    a    h    r      t    s    g     e     s    e      l    l     s    c    h    a    f     t
+s 4       x 001           001 100 011  1101  000  000  000  101  011  1110  0100  001  1111  0101  001  0101  1100  1100  001  100  011  101  000  0100
+f 4       x 000
+h 3       x 011
+c 2       x 100
+a 2       x 101
+t 2       x 0100
+e 2       x 0101
+l 2       x 1100
+i 1       x 1101        
+r 1       x 1110
+g 1       x 1111
+
+gr 2      x 111
+il 3      x 110
+et 4      x 010
+ac 4      x 10
+gril 5    x 11
+het 7	  x 01
+sf 8      x 00
+grilac 9  x 1
+hetsf 15  x 0
+
+grilachetsf 24
+
+
+                      
+                     10001011111011000001010111001
+hallo_welt
+
+l  11
+a  101
+e  010
+o  011
+_  000
+w  001
+h  1000
+t  1001
+
+
+
+erhaltener code : 101001001101100101110001001111001011111100001101 
+
+baum :
+E = 00
+
+A = 010
+
+G = 011
+
+S = 1000
+
+C = 1001
+
+B = 1010
+
+R = 1011
+
+F = 1100
+
+L = 1101
+
+H = 1110
+
+U = 1111
+ 
+			1010 010 011 011 00 1011 1000 1001 1110 010 1111 1100 00 1101
+                          B   A   G   G  E   R    S    C    H    A    U    F  E  L
+löusng : BAGGERSCHAUFEL
